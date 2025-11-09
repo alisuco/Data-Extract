@@ -1,4 +1,4 @@
-# Projeto 3 (Sprint 4, 5 e 6)
+# Extração de dados de notas fiscais usando textract e LLM via AWS bedrock e AWS lambda
 
 ## Sobre o Projeto
 
